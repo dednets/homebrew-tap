@@ -3,28 +3,28 @@
 class Dednetsctl < Formula
   desc "Manage DedNets hosts, public URLs, and the MCP server for AI agents"
   homepage "https://dednets.com"
-  version "0.14.8"
+  version "0.14.9"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://releases.dednets.com/cli/v0.14.8/dednetsctl-0.14.8-darwin-arm64.tar.gz"
-      sha256 "1539404d6d32e16fc3055f59e2f9fbcbab6c727a55e9262c2fb0e13a78de17a2"
+      url "https://releases.dednets.com/cli/v0.14.9/dednetsctl-0.14.9-darwin-arm64.tar.gz"
+      sha256 "3a162dde5e6666bd41bc448f41338379ff68066f979a37ce52d5e8af22fb32ef"
     end
     on_intel do
-      url "https://releases.dednets.com/cli/v0.14.8/dednetsctl-0.14.8-darwin-amd64.tar.gz"
-      sha256 "9c0b68f2bb68e19266af03aedc5242e8181d6b0aa417f697c433bcf443632f43"
+      url "https://releases.dednets.com/cli/v0.14.9/dednetsctl-0.14.9-darwin-amd64.tar.gz"
+      sha256 "895399c6549891c6fe1fbfaf44a5613b604bba283b64064ada9512720fcc85af"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://releases.dednets.com/cli/v0.14.8/dednetsctl-0.14.8-linux-arm64.tar.gz"
-      sha256 "399491aecfb01ac746d0c2167415f2f7adf030f37ff42e9bcf170b389efdf691"
+      url "https://releases.dednets.com/cli/v0.14.9/dednetsctl-0.14.9-linux-arm64.tar.gz"
+      sha256 "07b0065b379f007f4a4d01e35d2e6946f816bf23600c79545062f8bccdc8ef80"
     end
     on_intel do
-      url "https://releases.dednets.com/cli/v0.14.8/dednetsctl-0.14.8-linux-amd64.tar.gz"
-      sha256 "05a4f26f1f0f84f606b80b488ed94305e7089b43c6896bb2d2d89c978d930ac8"
+      url "https://releases.dednets.com/cli/v0.14.9/dednetsctl-0.14.9-linux-amd64.tar.gz"
+      sha256 "2129d7e2649fd85fad401e75b7409b8704d85893cb904bf93a034b48fe58b908"
     end
   end
 
