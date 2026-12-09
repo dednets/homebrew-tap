@@ -3,28 +3,28 @@
 class Dednetsctl < Formula
   desc "Manage DedNets hosts, public URLs, and the MCP server for AI agents"
   homepage "https://dednets.com"
-  version "0.14.9"
+  version "0.17.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://releases.dednets.com/cli/v0.14.9/dednetsctl-0.14.9-darwin-arm64.tar.gz"
-      sha256 "3a162dde5e6666bd41bc448f41338379ff68066f979a37ce52d5e8af22fb32ef"
+      url "https://releases.dednets.com/cli/v0.17.0/dednetsctl-0.17.0-darwin-arm64.tar.gz"
+      sha256 "2d7284fff4343b9fe4966998387f6400ce322df73dc9fe9ee633deb7da0ca556"
     end
     on_intel do
-      url "https://releases.dednets.com/cli/v0.14.9/dednetsctl-0.14.9-darwin-amd64.tar.gz"
-      sha256 "895399c6549891c6fe1fbfaf44a5613b604bba283b64064ada9512720fcc85af"
+      url "https://releases.dednets.com/cli/v0.17.0/dednetsctl-0.17.0-darwin-amd64.tar.gz"
+      sha256 "220bf96784988f971ff44d2f812ba1907c3c9781ca0ff31b402e9086f0503ef2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://releases.dednets.com/cli/v0.14.9/dednetsctl-0.14.9-linux-arm64.tar.gz"
-      sha256 "07b0065b379f007f4a4d01e35d2e6946f816bf23600c79545062f8bccdc8ef80"
+      url "https://releases.dednets.com/cli/v0.17.0/dednetsctl-0.17.0-linux-arm64.tar.gz"
+      sha256 "4e1dccc0945a3ef9964ef61eb4245eb38707c6d698e3c57ee4b9e0370e1afcbd"
     end
     on_intel do
-      url "https://releases.dednets.com/cli/v0.14.9/dednetsctl-0.14.9-linux-amd64.tar.gz"
-      sha256 "2129d7e2649fd85fad401e75b7409b8704d85893cb904bf93a034b48fe58b908"
+      url "https://releases.dednets.com/cli/v0.17.0/dednetsctl-0.17.0-linux-amd64.tar.gz"
+      sha256 "0a3178e3db8d20ed7fc0509ed2f578414af0e83dc6b1335195cb58ffe4064787"
     end
   end
 
@@ -40,7 +40,7 @@ class Dednetsctl < Formula
         export DEDNETS_TOKEN=...   # Console > Settings > API tokens
 
       Then wire an AI agent to it with:  dednetsctl mcp
-      Guide: https://docs.dednets.com/automation/ai-agent/
+      Guide: https://dednets.com/automation/ai-agent/
 
       This formula pins one CLI version. If the MCP server warns on stderr that
       the CLI and the Console disagree, run:  brew upgrade dednetsctl

@@ -24,7 +24,7 @@ export DEDNETS_CONSOLE=https://console.dednets.com   # omit for the hosted Conso
 export DEDNETS_TOKEN=...                             # Console > Settings > API tokens
 ```
 
-Docs: <https://docs.dednets.com/automation/ai-agent/>
+Docs: <https://dednets.com/automation/ai-agent/>
 
 A Homebrew install pins one CLI version. If the MCP server warns on stderr
 that the CLI and the Console disagree, run `brew upgrade dednetsctl`, or use
